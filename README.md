@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 本仓库已合并到 mono 仓库 [lvgj-stack/stander-forward](https://github.com/lvgj-stack/stander-forward) 的 [`admin/`](https://github.com/lvgj-stack/stander-forward/tree/main/admin) 目录（提交历史已保留），这里不再维护。
+
 # naive-admin-go
 
 ### 基于 [vue-naive-admin 2.0版](https://gitee.com/isme-admin/vue-naive-admin) 前端框架的 golan版本做服务端
